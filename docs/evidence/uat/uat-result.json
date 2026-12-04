@@ -1,0 +1,119 @@
+{
+  "meta": {
+    "suite": "UAT",
+    "executedAt": "2026-12-04T05:46:17.672Z",
+    "browser": "Chromium 158.0.8127.88",
+    "total": 12,
+    "ok": 12
+  },
+  "results": [
+    {
+      "id": "UAT-01",
+      "title": "スマホで初めて開き、最初の買い物を記録する",
+      "status": "OK",
+      "detail": "",
+      "evidence": "UAT-01.png",
+      "errors": [],
+      "ms": 421
+    },
+    {
+      "id": "UAT-02",
+      "title": "1か月分（15件）の家計を記録し、月末に収支を確認する",
+      "status": "OK",
+      "detail": "収入 685,000円／支出 131,230円／収支 553,770円",
+      "evidence": "UAT-02.png",
+      "errors": [],
+      "ms": 2492
+    },
+    {
+      "id": "UAT-03",
+      "title": "月初に予算を決め、使いすぎに気づける",
+      "status": "OK",
+      "detail": "",
+      "evidence": "UAT-03.png",
+      "errors": [],
+      "ms": 874
+    },
+    {
+      "id": "UAT-04",
+      "title": "金額の打ち間違いと二重登録を直す",
+      "status": "OK",
+      "detail": "",
+      "evidence": "UAT-04.png",
+      "errors": [],
+      "ms": 897
+    },
+    {
+      "id": "UAT-05",
+      "title": "先月と今月を比べて振り返る",
+      "status": "OK",
+      "detail": "",
+      "evidence": "UAT-05.png",
+      "errors": [],
+      "ms": 1104
+    },
+    {
+      "id": "UAT-06",
+      "title": "自分用のカテゴリを作り、使わないカテゴリを消す",
+      "status": "OK",
+      "detail": "",
+      "evidence": "UAT-06.png",
+      "errors": [],
+      "ms": 561
+    },
+    {
+      "id": "UAT-07",
+      "title": "バックアップを取り、別のブラウザで続きから使う",
+      "status": "OK",
+      "detail": "",
+      "evidence": "UAT-07.png",
+      "errors": [],
+      "ms": 3022
+    },
+    {
+      "id": "UAT-08",
+      "title": "CSVを書き出してExcelで集計する",
+      "status": "OK",
+      "detail": "ファイル名 kakeibo_20261204.csv",
+      "evidence": "UAT-08.png",
+      "errors": [],
+      "ms": 2352
+    },
+    {
+      "id": "UAT-09",
+      "title": "アプリを閉じて翌日開いても記録が残っている",
+      "status": "OK",
+      "detail": "",
+      "evidence": "UAT-09.png",
+      "errors": [],
+      "ms": 944
+    },
+    {
+      "id": "UAT-10",
+      "title": "入力を間違えたときに何を直せばいいか分かる",
+      "status": "OK",
+      "detail": "",
+      "evidence": "UAT-10.png",
+      "errors": [],
+      "ms": 417
+    },
+    {
+      "id": "UAT-11",
+      "title": "スマホで片手で記録から確認まで行える",
+      "status": "OK",
+      "detail": "",
+      "evidence": "UAT-11.png",
+      "errors": [],
+      "ms": 2405
+    },
+    {
+      "id": "UAT-12",
+      "title": "練習で入れたデータを全部消して使い始める",
+      "status": "OK",
+      "detail": "",
+      "evidence": "UAT-12.png",
+      "errors": [],
+      "ms": 1211
+    }
+  ]
+}

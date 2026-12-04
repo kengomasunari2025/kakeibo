@@ -1,0 +1,542 @@
+{
+  "meta": {
+    "suite": "総合テスト",
+    "executedAt": "2026-12-04T05:45:54.170Z",
+    "browser": "Chromium 158.0.8127.88",
+    "total": 59,
+    "ok": 59
+  },
+  "results": [
+    {
+      "id": "ST-001",
+      "title": "初回起動時の表示",
+      "status": "OK",
+      "detail": "",
+      "evidence": "ST-001.png",
+      "errors": [],
+      "ms": 554
+    },
+    {
+      "id": "ST-002",
+      "title": "タブ切替",
+      "status": "OK",
+      "detail": "",
+      "evidence": "ST-002.png",
+      "errors": [],
+      "ms": 453
+    },
+    {
+      "id": "ST-003",
+      "title": "月切替（前月・翌月・今月・年またぎ）",
+      "status": "OK",
+      "detail": "",
+      "evidence": "ST-003.png",
+      "errors": [],
+      "ms": 712
+    },
+    {
+      "id": "ST-004",
+      "title": "記録ボタンが全画面に表示される",
+      "status": "OK",
+      "detail": "",
+      "evidence": "ST-004.png",
+      "errors": [],
+      "ms": 747
+    },
+    {
+      "id": "ST-010",
+      "title": "記録ダイアログの初期値",
+      "status": "OK",
+      "detail": "",
+      "evidence": "ST-010.png",
+      "errors": [],
+      "ms": 259
+    },
+    {
+      "id": "ST-011",
+      "title": "他の月を表示中の日付初期値",
+      "status": "OK",
+      "detail": "",
+      "evidence": "ST-011.png",
+      "errors": [],
+      "ms": 355
+    },
+    {
+      "id": "ST-012",
+      "title": "支出の登録（正常）",
+      "status": "OK",
+      "detail": "",
+      "evidence": "ST-012.png",
+      "errors": [],
+      "ms": 427
+    },
+    {
+      "id": "ST-013",
+      "title": "収入の登録（正常）",
+      "status": "OK",
+      "detail": "",
+      "evidence": "ST-013.png",
+      "errors": [],
+      "ms": 430
+    },
+    {
+      "id": "ST-014",
+      "title": "種別切替でカテゴリがリセットされる",
+      "status": "OK",
+      "detail": "",
+      "evidence": "ST-014.png",
+      "errors": [],
+      "ms": 367
+    },
+    {
+      "id": "ST-015",
+      "title": "日付未入力",
+      "status": "OK",
+      "detail": "",
+      "evidence": "ST-015.png",
+      "errors": [],
+      "ms": 389
+    },
+    {
+      "id": "ST-016",
+      "title": "カテゴリ未選択",
+      "status": "OK",
+      "detail": "",
+      "evidence": "ST-016.png",
+      "errors": [],
+      "ms": 330
+    },
+    {
+      "id": "ST-017",
+      "title": "金額未入力",
+      "status": "OK",
+      "detail": "",
+      "evidence": "ST-017.png",
+      "errors": [],
+      "ms": 346
+    },
+    {
+      "id": "ST-018",
+      "title": "金額 下限外（0）",
+      "status": "OK",
+      "detail": "",
+      "evidence": "ST-018.png",
+      "errors": [],
+      "ms": 363
+    },
+    {
+      "id": "ST-019",
+      "title": "金額 下限（1）・上限（99,999,999）",
+      "status": "OK",
+      "detail": "",
+      "evidence": "ST-019.png",
+      "errors": [],
+      "ms": 519
+    },
+    {
+      "id": "ST-020",
+      "title": "金額 上限外（100,000,000）",
+      "status": "OK",
+      "detail": "",
+      "evidence": "ST-020.png",
+      "errors": [],
+      "ms": 377
+    },
+    {
+      "id": "ST-021",
+      "title": "金額 小数・文字・マイナス",
+      "status": "OK",
+      "detail": "",
+      "evidence": "ST-021.png",
+      "errors": [],
+      "ms": 759
+    },
+    {
+      "id": "ST-022",
+      "title": "金額 全角数字・カンマ付き",
+      "status": "OK",
+      "detail": "",
+      "evidence": "ST-022.png",
+      "errors": [],
+      "ms": 534
+    },
+    {
+      "id": "ST-023",
+      "title": "メモ 100文字／101文字",
+      "status": "OK",
+      "detail": "",
+      "evidence": "ST-023.png",
+      "errors": [],
+      "ms": 592
+    },
+    {
+      "id": "ST-024",
+      "title": "複数エラーの同時表示とエラー解消",
+      "status": "OK",
+      "detail": "",
+      "evidence": "ST-024.png",
+      "errors": [],
+      "ms": 455
+    },
+    {
+      "id": "ST-025",
+      "title": "キャンセル・Esc・×で閉じる",
+      "status": "OK",
+      "detail": "",
+      "evidence": "ST-025.png",
+      "errors": [],
+      "ms": 485
+    },
+    {
+      "id": "ST-026",
+      "title": "別の月の日付で登録すると表示月が移動する",
+      "status": "OK",
+      "detail": "",
+      "evidence": "ST-026.png",
+      "errors": [],
+      "ms": 379
+    },
+    {
+      "id": "ST-030",
+      "title": "一覧表示と並び順",
+      "status": "OK",
+      "detail": "",
+      "evidence": "ST-030.png",
+      "errors": [],
+      "ms": 312
+    },
+    {
+      "id": "ST-031",
+      "title": "同日の明細は登録の新しい順",
+      "status": "OK",
+      "detail": "",
+      "evidence": "ST-031.png",
+      "errors": [],
+      "ms": 706
+    },
+    {
+      "id": "ST-032",
+      "title": "明細0件の表示",
+      "status": "OK",
+      "detail": "",
+      "evidence": "ST-032.png",
+      "errors": [],
+      "ms": 280
+    },
+    {
+      "id": "ST-033",
+      "title": "絞り込み（種別・カテゴリ）",
+      "status": "OK",
+      "detail": "",
+      "evidence": "ST-033.png",
+      "errors": [],
+      "ms": 306
+    },
+    {
+      "id": "ST-034",
+      "title": "絞り込み（キーワード・部分一致・大文字小文字無視）",
+      "status": "OK",
+      "detail": "",
+      "evidence": "ST-034.png",
+      "errors": [],
+      "ms": 326
+    },
+    {
+      "id": "ST-035",
+      "title": "絞り込み条件を保ったまま月を切り替える",
+      "status": "OK",
+      "detail": "",
+      "evidence": "ST-035.png",
+      "errors": [],
+      "ms": 346
+    },
+    {
+      "id": "ST-036",
+      "title": "明細の編集",
+      "status": "OK",
+      "detail": "",
+      "evidence": "ST-036.png",
+      "errors": [],
+      "ms": 448
+    },
+    {
+      "id": "ST-037",
+      "title": "編集で種別・カテゴリ・日付（月）を変更",
+      "status": "OK",
+      "detail": "",
+      "evidence": "ST-037.png",
+      "errors": [],
+      "ms": 437
+    },
+    {
+      "id": "ST-038",
+      "title": "削除の確認とキャンセル",
+      "status": "OK",
+      "detail": "",
+      "evidence": "ST-038.png",
+      "errors": [],
+      "ms": 362
+    },
+    {
+      "id": "ST-039",
+      "title": "削除の実行",
+      "status": "OK",
+      "detail": "",
+      "evidence": "ST-039.png",
+      "errors": [],
+      "ms": 497
+    },
+    {
+      "id": "ST-040",
+      "title": "月次サマリー",
+      "status": "OK",
+      "detail": "",
+      "evidence": "ST-040.png",
+      "errors": [],
+      "ms": 219
+    },
+    {
+      "id": "ST-041",
+      "title": "赤字月の表示",
+      "status": "OK",
+      "detail": "",
+      "evidence": "ST-041.png",
+      "errors": [],
+      "ms": 222
+    },
+    {
+      "id": "ST-042",
+      "title": "カテゴリ別支出（ドーナツ・凡例）",
+      "status": "OK",
+      "detail": "",
+      "evidence": "ST-042.png",
+      "errors": [],
+      "ms": 221
+    },
+    {
+      "id": "ST-043",
+      "title": "6か月推移グラフ",
+      "status": "OK",
+      "detail": "",
+      "evidence": "ST-043.png",
+      "errors": [],
+      "ms": 279
+    },
+    {
+      "id": "ST-050",
+      "title": "予算の保存",
+      "status": "OK",
+      "detail": "",
+      "evidence": "ST-050.png",
+      "errors": [],
+      "ms": 405
+    },
+    {
+      "id": "ST-051",
+      "title": "予算の入力チェック",
+      "status": "OK",
+      "detail": "",
+      "evidence": "ST-051.png",
+      "errors": [],
+      "ms": 346
+    },
+    {
+      "id": "ST-052",
+      "title": "予算0・空欄は「予算なし」",
+      "status": "OK",
+      "detail": "",
+      "evidence": "ST-052.png",
+      "errors": [],
+      "ms": 395
+    },
+    {
+      "id": "ST-053",
+      "title": "消化率の状態（境界値 79%／80%／100%／101%）",
+      "status": "OK",
+      "detail": "",
+      "evidence": "ST-053.png",
+      "errors": [],
+      "ms": 278
+    },
+    {
+      "id": "ST-054",
+      "title": "ホームの予算の状況（消化率の高い順・最大5件）",
+      "status": "OK",
+      "detail": "",
+      "evidence": "ST-054.png",
+      "errors": [],
+      "ms": 218
+    },
+    {
+      "id": "ST-055",
+      "title": "消化率の表示と状態色の一致（端数）",
+      "status": "OK",
+      "detail": "",
+      "evidence": "ST-055.png",
+      "errors": [],
+      "ms": 262
+    },
+    {
+      "id": "ST-060",
+      "title": "カテゴリの追加と記録での利用",
+      "status": "OK",
+      "detail": "",
+      "evidence": "ST-060.png",
+      "errors": [],
+      "ms": 628
+    },
+    {
+      "id": "ST-061",
+      "title": "カテゴリ名の入力チェック",
+      "status": "OK",
+      "detail": "",
+      "evidence": "ST-061.png",
+      "errors": [],
+      "ms": 524
+    },
+    {
+      "id": "ST-062",
+      "title": "使用中カテゴリは削除できない／未使用は削除できる",
+      "status": "OK",
+      "detail": "",
+      "evidence": "ST-062.png",
+      "errors": [],
+      "ms": 457
+    },
+    {
+      "id": "ST-070",
+      "title": "CSV出力",
+      "status": "OK",
+      "detail": "",
+      "evidence": "ST-070.png",
+      "errors": [],
+      "ms": 332
+    },
+    {
+      "id": "ST-071",
+      "title": "バックアップ保存",
+      "status": "OK",
+      "detail": "",
+      "evidence": "ST-071.png",
+      "errors": [],
+      "ms": 320
+    },
+    {
+      "id": "ST-072",
+      "title": "バックアップから復元（正常）",
+      "status": "OK",
+      "detail": "",
+      "evidence": "ST-072.png",
+      "errors": [],
+      "ms": 425
+    },
+    {
+      "id": "ST-073",
+      "title": "不正なバックアップファイル",
+      "status": "OK",
+      "detail": "",
+      "evidence": "ST-073.png",
+      "errors": [],
+      "ms": 326
+    },
+    {
+      "id": "ST-074",
+      "title": "復元のキャンセル",
+      "status": "OK",
+      "detail": "",
+      "evidence": "ST-074.png",
+      "errors": [],
+      "ms": 299
+    },
+    {
+      "id": "ST-075",
+      "title": "すべてのデータを削除",
+      "status": "OK",
+      "detail": "",
+      "evidence": "ST-075.png",
+      "errors": [],
+      "ms": 431
+    },
+    {
+      "id": "ST-076",
+      "title": "データの保持（再読み込み・ブラウザ再起動）",
+      "status": "OK",
+      "detail": "",
+      "evidence": "ST-076.png",
+      "errors": [],
+      "ms": 527
+    },
+    {
+      "id": "ST-077",
+      "title": "保存データが壊れている場合",
+      "status": "OK",
+      "detail": "",
+      "evidence": "ST-077.png",
+      "errors": [],
+      "ms": 251
+    },
+    {
+      "id": "ST-080",
+      "title": "初回表示の速さ",
+      "status": "OK",
+      "detail": "表示 70ms、JS+CSS 180.5KB",
+      "evidence": "ST-080.png",
+      "errors": [],
+      "ms": 310
+    },
+    {
+      "id": "ST-081",
+      "title": "明細1,000件での操作の速さ",
+      "status": "OK",
+      "detail": "明細表示 125ms／絞り込み 33ms／月切替 33ms／ホーム 38ms",
+      "evidence": "ST-081.png",
+      "errors": [],
+      "ms": 472
+    },
+    {
+      "id": "ST-082",
+      "title": "レスポンシブ（360／375／768／1280／1920px）",
+      "status": "OK",
+      "detail": "360px OK／375px OK／768px OK／1280px OK／1920px OK",
+      "evidence": "ST-082.png",
+      "errors": [],
+      "ms": 1632
+    },
+    {
+      "id": "ST-083",
+      "title": "キーボードのみで記録できる",
+      "status": "OK",
+      "detail": "",
+      "evidence": "ST-083.png",
+      "errors": [],
+      "ms": 283
+    },
+    {
+      "id": "ST-084",
+      "title": "入力項目のラベル",
+      "status": "OK",
+      "detail": "",
+      "evidence": "ST-084.png",
+      "errors": [],
+      "ms": 440
+    },
+    {
+      "id": "ST-085",
+      "title": "外部への通信がない",
+      "status": "OK",
+      "detail": "通信 3 件：/, /assets/index-j06FNELh.js, /assets/index-BkQdMPDs.css",
+      "evidence": "ST-085.png",
+      "errors": [],
+      "ms": 674
+    },
+    {
+      "id": "ST-086",
+      "title": "静的ファイルのみで動作",
+      "status": "OK",
+      "detail": "/favicon.svg, /assets/index-j06FNELh.js, /assets/index-BkQdMPDs.css",
+      "evidence": "ST-086.png",
+      "errors": [],
+      "ms": 209
+    }
+  ]
+}
